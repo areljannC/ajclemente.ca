@@ -9,18 +9,16 @@ export default defineConfig({
 		plugins: [tailwindcss()]
 	},
 	integrations: [vue()],
-	experimental: {
-		fonts: [
-			{
-				provider: fontProviders.google(),
-				name: 'Patrick Hand',
-				cssVariable: '--font-patrick-hand'
-			},
-			{
-				provider: fontProviders.google(),
-				name: 'JetBrains Mono',
-				cssVariable: '--font-jetbrains-mono'
-			}
-		]
-	}
+	fonts: [
+		{
+			provider: fontProviders.google(),
+			name: 'Patrick Hand',
+			cssVariable: '--font-patrick-hand'
+		},
+		{
+			provider: fontProviders.google(),
+			name: 'JetBrains Mono',
+			cssVariable: '--font-jetbrains-mono'
+		}
+	]
 });
