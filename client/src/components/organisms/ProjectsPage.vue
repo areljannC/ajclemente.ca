@@ -28,9 +28,14 @@ const projects = [
 					<li v-for="project in projects" :key="project.name">
 						<article class="flex flex-col items-start p-4 border rounded-md">
 							<h2 class="text-2xl font-semibold">
-								<a :href="project.link" class="underline text-blue-400 hover:text-blue-500">{{
-									project.name
-								}}</a>
+								<a
+									v-if="project.link"
+									:href="project.link"
+									class="underline text-blue-400 hover:text-blue-500"
+								>
+									{{ project.name }}
+								</a>
+								<span v-else>{{ project.name }}</span>
 							</h2>
 							<p class="text-lg">{{ project.description }}</p>
 							<ul class="flex gap-2 justify-center mt-2">

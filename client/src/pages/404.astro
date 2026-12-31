@@ -3,6 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import NotFoundPage from '../components/organisms/NotFoundPage.vue';
 ---
 
-<BaseLayout title="404" description="Page not found.">
-	<NotFoundPage client:load />
+<BaseLayout title="404" description="Page not found." redirectTo="/" redirectAfter={5}>
+	<NotFoundPage />
 </BaseLayout>

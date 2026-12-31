@@ -7,11 +7,7 @@ import Grid from '../molecules/Grid.vue';
 		<main class="w-full h-full flex flex-col">
 			<section class="m-auto flex flex-col justify-center items-center text-center">
 				<h1 class="text-4xl font-bold">Hi, I'm AJ.</h1>
-				<ul class="flex gap-4" role="list">
-					<li role="listitem">
-						<a class="text-lg underline text-blue-400 hover:text-blue-500" href="/projects">Projects</a>
-					</li>
-				</ul>
+
 			</section>
 		</main>
 	</Grid>
